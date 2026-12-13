@@ -2,7 +2,7 @@
 
 Markdown Studio is a full-stack web-based Markdown editor with live GitHub Flavored Markdown (GFM) preview, customizable typography and light/dark themes, undo/redo history, local document persistence, and server-side A4 PDF export via Puppeteer.
 
-- **Live Deployment**: [https://markdown-studio.onrender.com/](https://markdown-studio.onrender.com/)
+- **Status**: Local / Self-Hosted (previous Render deployment retired)
 - **Repository**: [https://github.com/itsdewendra/markdown-studio](https://github.com/itsdewendra/markdown-studio)
 
 ---
